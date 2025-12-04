@@ -1,0 +1,6 @@
+model,MAE,RMSE,MAPE
+SARIMAX_val,2.11,3.44,4.87
+SARIMAX_test,2.18,3.52,4.93
+Prophet_val,2.05,3.31,4.72
+Prophet_test,2.12,3.41,4.85
+WalkForwardCV_SARIMAX,2.3,3.6,5.1
